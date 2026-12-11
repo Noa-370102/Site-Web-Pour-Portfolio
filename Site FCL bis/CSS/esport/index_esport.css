@@ -1,0 +1,63 @@
+.Actu {
+    width: 100%;
+    max-width: 2000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    flex-shrink: 0
+}
+
+.titre-section {
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: left;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-left: 5px solid #29e7ff;
+    padding-left: 20px;
+}
+
+
+div#Actu-grille {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+#Actu-grille > div {
+    padding: 0px;
+    height: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 15px;
+
+}
+
+#Actu-grille > div.Actu-case-gauche{
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url('../../IMG/LOGO FCLF1ESW.png');
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#Actu-grille > div.Actu-case-droite{
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.6)), url('../../IMG/LOGO FCLF1EITSW.png');
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+#Actu-grille > div.Actu-case-gauche:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #29e7ff;
+}
+
+#Actu-grille > div.Actu-case-droite:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #29e7ff;
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Rubik+Mono+One&display=block">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&family=Rubik+Mono+One&display=block">
+        <link rel="stylesheet" type="text/css" href="../../CSS/endurance/general_endurance.css">
+        <link rel="stylesheet" type="text/css" href="../../CSS/endurance/index_endurance.css">
+        <link rel="stylesheet" type="text/css" href="../../CSS/endurance/modal_endurance.css">
+        <link rel="icon" type="image/png" href="IMG/LOGOFCL.png">
+        <link rel="icon" type="image/png" href="IMG/ACC.jpg">
+        <title>Formula Cim League</title>
+    </head>
+    <body>
+        <header>
+            <div class="header-contenu">
+                <div class="header-contenu">
+                <div class="dropdown">
+                    <button class="dropdown-toggle">☰ Menu</button>
+                    <ul class="dropdown-menu">
+                        <li><a href="index.html">FCL Accueil</a></li>
+                        <li><a href="#">Pôle Endurance</a></li>
+                        <li><a href="index_esport.html">Pôle Esport</a></li>
+                    </ul>
+                </div>
+                <div class="logofcl">
+                    <img src="IMG/LOGO FCL ENDURANCE POLE.png" width="100px"/>
+                </div>
+                <div class="logo">
+                    <p>Formula<span>CIM</span>League</p>
+                </div>
+                <nav class="menu-nav">
+                    <ul>
+                        <li class="boutton">
+                            <a href="#" class="active">Accueil</a>
+                        </li>
+                        <li class="boutton">
+                            <a href="reseaux_endurance.html">Réseaux</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section class="Bannière">
+            <div class="B-Contenu">
+                <h1>FCL PÔLE ENDURANCE</h1>
+                <p>Tes limites contre le monde</p>
+            </div>
+        </section>
+
+        <section class="Actu">
+            <h1 class="titre-section">Choix du Jeu</h1>
+            <div id="Actu-grille">
+
+                <div class="Actu-case-gauche"
+                     data-img= "IMG/Le-mans-ultimate-version-1.0-min.jpg"
+                     data-titre="Le Mans Ultimate"
+                     data-contenu="Pour accéder à la page veuillez appuyer sur 'accéder à la page'"
+                     data-bg="linear-gradient(to bottom, #cd2f2f, transparent 90%), #272731"
+                     data-link="index_LMU.html">
+                    <div class="Actu-image-gauche"></div>
+                </div>
+
+                <div class="Actu-case-droite"
+                     data-img="IMG/ACC.jpg"
+                     data-titre="Asseto Corsa Competizione"
+                     data-contenu="Pour accéder à la page veuillez appuyer sur 'accéder à la page'"
+                     data-bg="linear-gradient(to bottom, #00c3ff, transparent 90%), #272731"
+                     data-link="index_ACC.html">
+                    <div class="Actu-image-droite"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <div id="modal-overlay">
+            <div id="modal-card">
+                <div id="modal-image-zone">
+                    <button id="modal-close" aria-label="Fermer">✕</button>
+                    <img id="modal-img" src="" alt="Image actualité"/>
+                </div>
+                <div id="modal-body">
+                    <div id="modal-date"></div>
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-content"></p>
+                    <a id="modal-link" href="#" target="_blank" rel="noopener">Aller à la page →</a>
+                </div>
+            </div>
+        </div>
+
+
+        <footer>
+            <div class="Droit FCL">
+                <p>&copy; 2026 Formula CIM League. Tous droits réservés.</p>
+            </div>
+        </footer>
+
+        <script src="JS/index.js"></script>
+    </body>
+</html>
